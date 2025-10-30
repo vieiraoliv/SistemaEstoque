@@ -1,0 +1,51 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# C# files
+*.cs text diff=csharp
+*.csx text diff=csharp
+*.cshtml text diff=html
+*.csproj text diff=xml
+
+# JSON files
+*.json text
+
+# SQL files
+*.sql text
+
+# Documentation
+*.md text
+*.txt text
+README text
+
+# Visual Studio
+*.sln text eol=crlf
+*.csproj text eol=crlf
+*.vbproj text eol=crlf
+*.vcxproj text eol=crlf
+*.vcproj text eol=crlf
+*.dbproj text eol=crlf
+*.fsproj text eol=crlf
+*.lsproj text eol=crlf
+*.wixproj text eol=crlf
+*.modelproj text eol=crlf
+*.sqlproj text eol=crlf
+*.wwaproj text eol=crlf
+
+# Ignore VS temp files
+*.suo binary
+*.user binary
+*.userosscache binary
+*.sln.docstates binary
+*.userprefs binary
+
+# Build results
+[Dd]ebug/ binary
+[Rr]elease/ binary
+x64/ binary
+x86/ binary
+[Bb]in/ binary
+[Oo]bj/ binary
+
+# Visual Studio cache/options directory
+.vs/ binary

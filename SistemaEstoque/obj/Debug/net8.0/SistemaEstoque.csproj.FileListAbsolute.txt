@@ -1,0 +1,6 @@
+D:\checkpoint2\SistemaEstoque\SistemaEstoque\obj\Debug\net8.0\SistemaEstoque.csproj.AssemblyReference.cache
+D:\checkpoint2\SistemaEstoque\SistemaEstoque\obj\Debug\net8.0\SistemaEstoque.GeneratedMSBuildEditorConfig.editorconfig
+D:\checkpoint2\SistemaEstoque\SistemaEstoque\obj\Debug\net8.0\SistemaEstoque.AssemblyInfoInputs.cache
+D:\checkpoint2\SistemaEstoque\SistemaEstoque\obj\Debug\net8.0\SistemaEstoque.AssemblyInfo.cs
+D:\checkpoint2\SistemaEstoque\SistemaEstoque\obj\Debug\net8.0\SistemaEstoque.csproj.CoreCompileInputs.cache
+D:\checkpoint2\SistemaEstoque\SistemaEstoque\obj\Debug\net8.0\SistemaEstoque.MvcApplicationPartsAssemblyInfo.cache
